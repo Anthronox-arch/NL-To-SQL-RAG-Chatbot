@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+requests
+mysql-connector-python
+python-dotenv
+google-genai
+chromadb
+sqlglot
+sqlparse
+pandas
